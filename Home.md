@@ -1,4 +1,4 @@
-Game Design Document Template
+Game Design Document
  
 The following is an outline of a game design document.  It is required for large digital games
 
