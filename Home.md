@@ -296,6 +296,6 @@ Enemy model/Player from:
 http://tf3dm.com/3d-model/low-poly-character-rigged-47686.html 
 
 Enemy Weapons and Player weapon: made by David
-Terrain: made by David
-Girl: modified by David
-Animations: by David
+Terrain: made by Alec
+Girl: modified by Unity asset by Lowel
+Animations: by Lowel
